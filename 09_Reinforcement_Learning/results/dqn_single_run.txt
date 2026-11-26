@@ -1,0 +1,8 @@
+step   2000 eps=0.80 updates=375 last50: succ=0.28 coll=0.00 ret=-8.59
+step   4000 eps=0.60 updates=875 last50: succ=0.78 coll=0.00 ret=2.80
+step   6000 eps=0.41 updates=1375 last50: succ=0.82 coll=0.00 ret=4.26
+step   8000 eps=0.21 updates=1875 last50: succ=0.46 coll=0.00 ret=-0.94
+step  10000 eps=0.05 updates=2375 last50: succ=1.00 coll=0.00 ret=9.65
+step  12000 eps=0.05 updates=2875 last50: succ=1.00 coll=0.00 ret=9.64
+default [(2, 0), (2, 1), (2, 2), (2, 3), (2, 4)] success True invalid 0
+start_(0,0) [(0, 0), (1, 0), (1, 1), (2, 1), (2, 2), (2, 3), (2, 4)] success True invalid 0

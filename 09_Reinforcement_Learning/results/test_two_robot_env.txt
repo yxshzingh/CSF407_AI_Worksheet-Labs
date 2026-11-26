@@ -1,0 +1,30 @@
+joint-action encoding round trip: True | 25 joint actions
+
+=== Predictions (made by hand before running) ===
+[PASS] A(2, 1) B(2, 3) actions (3,2): collision=True (same), r=-10.0, pos=((2, 1), (2, 3)), term=True
+[PASS] A(2, 1) B(2, 2) actions (3,2): collision=True (swap), r=-10.0, pos=((2, 1), (2, 2)), term=True
+[PASS] A(2, 1) B(2, 2) actions (3,3): collision=False (None), r=-0.1, pos=((2, 2), (2, 3)), term=False
+[PASS] A(2, 1) B(2, 2) actions (0,4): collision=False (None), r=-0.1, pos=((1, 1), (2, 2)), term=False
+
+=== Robot already at its goal ===
+[PASS] A at goal asks Left: stays (2, 4), r=-0.1 (-0.1, no invalid, no arrival bonus)
+[PASS] A at goal asks Up (free cell): still stays
+[PASS] A newly arrives: r=4.9 (-0.1+5=4.9), k=1, term=False
+[PASS] A already at goal, next step: r=-0.1 (-0.1), no repeated +5
+[PASS] both arrive together: r=14.9 (-0.1+10+5=14.9), term=True, success=True
+[PASS] second robot arrives last: r=9.9 (-0.1+5+5=9.9), term=True
+[PASS] one invalid move: r=-1.1 (-0.1-1=-1.1), b=1
+[PASS] invalid by a robot at goal is not counted: b=1 (only B)
+
+=== Entering a waiting robot's cell is a collision ===
+[PASS] A enters waiting B's cell: collision=True, r=-10.0
+
+=== 40-step truncation ===
+[PASS] 40 joint waits -> truncated at step 40, terminated=False
+
+=== A hand-drawn collision-free route is accepted by the environment (NOT a planner) ===
+[PASS] 7-step route: no collision, finishes at ((2, 4), (2, 0)), return=14.3 
+   return = 14.30   (hand: 5 plain steps -0.5, + step4 4.9, + step7 9.9 = 14.30)
+[PASS] hand return matches
+
+ALL PASSED

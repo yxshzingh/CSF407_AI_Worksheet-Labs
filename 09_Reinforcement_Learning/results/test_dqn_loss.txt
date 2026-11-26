@@ -1,0 +1,4 @@
+loss = 11.27000  (hand 11.27000)  -> PASS
+no gradient reached the target network -> PASS
+online grads only on recorded actions' outputs -> PASS [-1.6666667461395264, -2.6666667461395264, -2.266666889190674, 0.0, 0.0]
+truncated loss 6.25 (hand 6.25) vs terminal loss 0.36 (hand 0.36) -> PASS

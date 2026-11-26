@@ -1,0 +1,17 @@
+=== Environment tests (position set explicitly) ===
+[PASS] (0, 0) action 0 -> (0, 0), r=-1.0, term=False
+[PASS] (1, 1) action 3 -> (1, 1), r=-1.0, term=False
+[PASS] (2, 1) action 3 -> (2, 2), r=-0.1, term=False
+[PASS] (2, 1) action 4 -> (2, 1), r=-0.1, term=False
+[PASS] (2, 3) action 3 -> (2, 4), r=10.0, term=True
+[PASS] 40 waits -> truncated at step 40, terminated=False
+[PASS] goal reached on step 40 -> terminated=True, truncated=False
+
+=== Q-learning update tests (synthetic numbers) ===
+[PASS] non-terminal: y=2.900 (hand 2.900), Q=0.9000 (hand 0.9000)
+[PASS] terminal r=5: y=5.000 (hand 5.000), Q=1.3200 (hand 1.3200)
+[PASS] truncated: bootstraps like non-terminal, Q=0.9000 (hand 0.9000)
+[PASS] only Q[s,a] changed
+Terminal case ignores next-state value: True
+
+ALL PASSED

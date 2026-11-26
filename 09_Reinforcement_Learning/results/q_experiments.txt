@@ -1,0 +1,246 @@
+{
+ "greedy_eval": {
+  "default": {
+   "path": [
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     2,
+     4
+    ]
+   ],
+   "actions": [
+    "Right",
+    "Right",
+    "Right",
+    "Right"
+   ],
+   "steps": 4,
+   "success": true,
+   "timeout": false,
+   "invalid": 0
+  },
+  "start_(0,0)": {
+   "path": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     2,
+     4
+    ]
+   ],
+   "actions": [
+    "Down",
+    "Down",
+    "Right",
+    "Right",
+    "Right",
+    "Right"
+   ],
+   "steps": 6,
+   "success": true,
+   "timeout": false,
+   "invalid": 0
+  }
+ },
+ "random_100": {
+  "success_frac": 0.18,
+  "timeout_frac": 0.82,
+  "mean_steps_success": 26.944444444444443,
+  "mean_invalid": 9.86
+ },
+ "train_success_last100_seed7": 1.0,
+ "train_return_last100_seed7": 9.654000000000003,
+ "no_exploration": {
+  "7": {
+   "train_success_last100": 1.0,
+   "train_success_overall": 0.998,
+   "greedy": {
+    "path": [
+     [
+      2,
+      0
+     ],
+     [
+      2,
+      1
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      4
+     ]
+    ],
+    "actions": [
+     "Right",
+     "Right",
+     "Right",
+     "Right"
+    ],
+    "steps": 4,
+    "success": true,
+    "timeout": false,
+    "invalid": 0
+   }
+  },
+  "8": {
+   "train_success_last100": 1.0,
+   "train_success_overall": 0.998,
+   "greedy": {
+    "path": [
+     [
+      2,
+      0
+     ],
+     [
+      2,
+      1
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      4
+     ]
+    ],
+    "actions": [
+     "Right",
+     "Right",
+     "Right",
+     "Right"
+    ],
+    "steps": 4,
+    "success": true,
+    "timeout": false,
+    "invalid": 0
+   }
+  }
+ },
+ "eps_greedy_seeds": {
+  "7": {
+   "train_success_last100": 1.0,
+   "train_success_overall": 0.8893333333333333,
+   "greedy": {
+    "path": [
+     [
+      2,
+      0
+     ],
+     [
+      2,
+      1
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      4
+     ]
+    ],
+    "actions": [
+     "Right",
+     "Right",
+     "Right",
+     "Right"
+    ],
+    "steps": 4,
+    "success": true,
+    "timeout": false,
+    "invalid": 0
+   }
+  },
+  "8": {
+   "train_success_last100": 1.0,
+   "train_success_overall": 0.9013333333333333,
+   "greedy": {
+    "path": [
+     [
+      2,
+      0
+     ],
+     [
+      2,
+      1
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      4
+     ]
+    ],
+    "actions": [
+     "Right",
+     "Right",
+     "Right",
+     "Right"
+    ],
+    "steps": 4,
+    "success": true,
+    "timeout": false,
+    "invalid": 0
+   }
+  }
+ }
+}

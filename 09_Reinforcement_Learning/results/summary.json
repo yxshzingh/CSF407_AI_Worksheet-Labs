@@ -1,0 +1,76 @@
+{
+ "two_robot": {
+  "seed 7, 60k": {
+   "default": {
+    "success": true,
+    "collision": false,
+    "timeout": false,
+    "steps": 9,
+    "invalid": 1
+   },
+   "AB_(0,0)_(4,4)": {
+    "success": true,
+    "collision": false,
+    "timeout": false,
+    "steps": 12,
+    "invalid": 0
+   },
+   "train_last50_success": 0.96,
+   "train_collision_overall": 0.27467637540453077
+  },
+  "seed 8, 60k": {
+   "default": {
+    "success": true,
+    "collision": false,
+    "timeout": false,
+    "steps": 9,
+    "invalid": 0
+   },
+   "AB_(0,0)_(4,4)": {
+    "success": false,
+    "collision": false,
+    "timeout": true,
+    "steps": 40,
+    "invalid": 0
+   },
+   "train_last50_success": 1.0,
+   "train_collision_overall": 0.32769158439116125
+  },
+  "seed 9, 60k (failed)": {
+   "default": {
+    "success": false,
+    "collision": false,
+    "timeout": true,
+    "steps": 40,
+    "invalid": 0
+   },
+   "AB_(0,0)_(4,4)": {
+    "success": false,
+    "collision": false,
+    "timeout": true,
+    "steps": 40,
+    "invalid": 0
+   },
+   "train_last50_success": 0.4,
+   "train_collision_overall": 0.3276595744680851
+  },
+  "seed 9, 120k": {
+   "default": {
+    "success": true,
+    "collision": false,
+    "timeout": false,
+    "steps": 8,
+    "invalid": 0
+   },
+   "AB_(0,0)_(4,4)": {
+    "success": true,
+    "collision": false,
+    "timeout": false,
+    "steps": 10,
+    "invalid": 0
+   },
+   "train_last50_success": 0.96,
+   "train_collision_overall": 0.24028336205246026
+  }
+ }
+}
